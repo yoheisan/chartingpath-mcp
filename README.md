@@ -6,7 +6,7 @@ It describes the past. It never gives buy or sell signals, price targets or advi
 
 - Website: https://chartingpath.com/use-with-claude
 - MCP Registry: `io.github.yoheisan/chartingpath`
-- Server URL (streamable HTTP): `https://dgznlsckoamseqcpzfqm.supabase.co/functions/v1/mcp`
+- Server URL (streamable HTTP): `https://api.chartingpath.com/functions/v1/mcp`
 
 ## Use it in Claude
 
