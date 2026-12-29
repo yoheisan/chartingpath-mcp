@@ -3,7 +3,7 @@
   "name": "io.github.yoheisan/chartingpath",
   "title": "ChartingPath",
   "description": "How unusual was today's move, and what followed similar moves? US stocks, ETFs and currencies.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://chartingpath.com/use-with-claude",
   "repository": {
     "url": "https://github.com/yoheisan/chartingpath-mcp",
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://dgznlsckoamseqcpzfqm.supabase.co/functions/v1/mcp"
+      "url": "https://api.chartingpath.com/functions/v1/mcp"
     }
   ]
 }
