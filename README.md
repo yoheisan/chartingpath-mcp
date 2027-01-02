@@ -27,7 +27,7 @@ Other MCP clients can connect and list the tools, but tool calls are answered on
 - "Add MSFT and AAPL to my watchlist and alert me when either makes a 95th-percentile move."
 - "How did my portfolio hold up in past market shocks?"
 
-## Tools (19)
+## Tools (12)
 
 | Tool | Title | What it does | Effect |
 |---|---|---|---|
@@ -39,16 +39,9 @@ Other MCP clients can connect and list the tools, but tool calls are answered on
 | `set_alert` | Set my ChartingPath watchlist alerts | Create, update, pause, resume, soft-delete or list watchlist alerts. Choose type, symbols or whole watchlist, 90/95/99th percentile, horizon, lookback years and email daily, email weekly or Claude only. | changes saved settings |
 | `manage_rules` | Manage my ChartingPath rules | List, save, pause, resume or remove the user's own close-only educational rules. Lab ids include stop_15_cash, cooling_5, trend_200_spy, breakout_252, rare_sell_21, cap_25 and rebalance_yearly. | changes saved settings |
 | `check_my_watchlist` | Check my watchlist today | One calm derived table for the latest completed session: move percentage, own-year rarity, not explained by the market or moved with the market, unusual yes/no, and alerts that fired. | read-only |
-| `log_decision` | Record a private decision | Record a ticker, decision and optional private reason for 30/90-session per-unit reviews. | records a private item |
-| `review_my_decisions` | Review my decisions | Read the user's private 30/90-session comparisons with holding and SPY, including unfinished reviews. | read-only |
-| `drawdown_check` | Drawdown check | Compare a covered ticker with its 52-week and three-year highs using percentages and historical case counts. | read-only |
-| `overlap_check` | Holdings overlap | Group two to fifty covered tickers by shared one-year daily-return co-movement without exposing prices or a series. | read-only |
-| `portfolio_analysis` | My portfolio analysis | Describe the signed-in user's own portfolio in their saved home currency, with verified asset/currency effects, SPY comparison, allocation and risk. Percentages and the user's own money only. | read-only |
-| `stress_replay` | Stress replay | Past episodes replayed in the saved home currency with coverage; describes the past only. | read-only |
-| `base_rates` | What usually followed this flag? | Read the same derived base rates as the public record, with complete counts, waiting cases and small-sample caveats. | read-only |
 | `scan_market` | Scan the market | Find latest-complete-session matches with each instrument's own-history similar-day counts and 5/21-session outcomes, statistics withheld below 30 cases per horizon; public record is secondary. | read-only |
 | `my_saved_scans` | My saved scans | List, run, create or update the user's own saved scans (same conditions as scan_market). Email delivery uses the user's verified account preferences and one daily digest. | records a private item |
-| `fx_context` | Currency focus | Home-currency comparison using at least three verified same-session major legs on both sides; under-review pairs stay withheld. | read-only |
+| `same_mistake_check` | Same mistake? | Before acting on a symbol, how the user's own past entries or exits under the same conditions turned out, from their imported trading record, with case counts. It never says whether to trade. | read-only |
 | `daily_brief_setup` | Set up your daily brief | Return a weekday Claude task prompt using the user's saved language, currency, time and zone; never creates a task or sends anything. | read-only |
 
 Every answer carries the as-of session, case counts, the line "Describes the past; not a signal or advice." and the data credit "Data provided by Twelve Data (https://twelvedata.com)".
@@ -56,7 +49,7 @@ Every answer carries the as-of session, case counts, the line "Describes the pas
 ## Data and privacy
 
 - Market figures are derived from licensed Twelve Data prices: percentages, percentiles and case counts only. No raw prices or price series are returned.
-- Personal tools (watchlist, alerts, rules, decisions, portfolio) act only on the signed-in user's own data.
+- Personal tools (watchlist, alerts, rules, saved scans, imported trading record) act only on the signed-in user's own data.
 - Results are for the user's personal, non-commercial use; do not redistribute them to other people, bots, newsletters or APIs.
 - Privacy: https://chartingpath.com/privacy · Terms: https://chartingpath.com/terms
 
